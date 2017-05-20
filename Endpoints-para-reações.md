@@ -34,11 +34,3 @@ reaction: {
 **DELETE** ```http://localhost:3000/api/reaction/:reaction```
 
 **Parâmetros:** :reaction = Id de uma reação 
-
-**Body:** 
-``` 
-reaction: {
-   title: String,
-   volume: Number
-} 
-```
